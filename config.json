@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "actions-ecosystem/action-get-latest-tag",
+    "synced_tag": "v1.6.0",
+    "synced_commit": "b7c32daec3395a9616f88548363a42652b22d435",
+    "archived": false
+  }
+}
